@@ -1,35 +1,35 @@
 {
+  "TSLA": [],
+  "WMT": [],
   "NVDA": [],
-  "BAC": [],
+  "XOM": [],
+  "JNJ": [],
   "AAPL": [
     {
       "year": 2026,
       "z": 1.71,
       "drift": 0.36,
       "worst_snippet": "",
-      "stock_return_pct": 25.45
+      "stock_return_pct": 24.47
     }
   ],
-  "MSFT": [],
-  "JPM": [],
-  "AMZN": [],
   "COST": [],
-  "META": [],
-  "XOM": [],
-  "TSLA": [],
-  "UNH": [],
-  "MA": [],
-  "WMT": [],
+  "AMZN": [],
+  "MSFT": [],
   "PG": [],
-  "GOOGL": [],
-  "NFLX": [],
-  "AMD": [],
+  "CVX": [],
+  "BAC": [],
+  "MA": [],
   "AVGO": [],
-  "LLY": [],
+  "JPM": [],
+  "GOOGL": [],
+  "UNH": [],
   "V": [],
-  "JNJ": [],
-  "KO": [],
   "CSCO": [],
+  "LLY": [],
+  "AMD": [],
+  "KO": [],
+  "META": [],
   "HD": [],
-  "CVX": []
+  "NFLX": []
 }
